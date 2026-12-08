@@ -9,5 +9,38 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-230614-6C59-ChuSchreierArbitraryMultiplicityRecurrence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix positive integers $p,q$. For each $n\\ge 1$, choose an arbitrary row of nonnegative multiplicities $(s_{n,1},\\ldots,s_{n,n})$. Let $a_n$ count the distinct submultisets $F$ of this row that contain $n$ and satisfy $q\\min F\\ge p|F|$.\n\nDoes every such array yield a sequence determined eventually by a fixed function of finitely many preceding counts? Precisely, for each choice of $p,q$ and the entire array, do there exist an order $r\\ge 0$, a starting index $N\\ge r+1$, and a function $R\\colon\\mathbb Z_{\\ge 0}^{\\,r}\\to\\mathbb Z_{\\ge 0}$ such that for every $n\\ge N$,\n$$a_n=R(a_{n-1},\\ldots,a_{n-r})?$$",
+          "title": "Chu et al.’s Problem 1 on recurrences for Schreier multisets with arbitrary multiplicities",
+          "value": "This asks how much the earlier counts constrain a new count when the allowed multiplicities can be set independently in every row."
+        },
+        "zh": {
+          "statement": "固定正整数 $p,q$。对每个 $n\\ge 1$，任取一行非负重数 $(s_{n,1},\\ldots,s_{n,n})$。令 $a_n$ 为这一行中含有 $n$ 且满足 $q\\min F\\ge p|F|$ 的不同子多重集 $F$ 的个数。\n\n每个这样的数组是否都使计数序列从某项开始由有限个先前计数经固定函数确定？具体来说，对每组 $p,q$ 和每个完整数组，是否存在阶数 $r\\ge 0$、起始下标 $N\\ge r+1$ 及函数 $R\\colon\\mathbb Z_{\\ge 0}^{\\,r}\\to\\mathbb Z_{\\ge 0}$，使每个 $n\\ge N$ 都满足\n$$a_n=R(a_{n-1},\\ldots,a_{n-r})?$$",
+          "title": "Chu 等人问题 1：任意重数的 Schreier 多重集计数递推",
+          "value": "本问考察在每行的允许重数可以独立选取时，已有计数能对下一项施加多少限制。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hùng Việt Chu",
+          "Yubo Geng",
+          "Julian King",
+          "Steven J. Miller",
+          "Garrett Tresch",
+          "Zachary Louis Vasseur"
+        ],
+        "locator": "Integers 26 (2026), #A53, §1, Problem 1, printed and PDF p. 2, “Find the recurrence (if any)”. In arXiv:2509.05158v1 the same question is Problem 1.1.",
+        "path": "README.md",
+        "prior_credit": "Chu, Geng, King, Miller, Tresch and Vasseur posed the arbitrary-array question and proved the fixed-multiplicity q=1 case in Theorem 1. The pinned TrureTuring theorem gives a constructive recurrence for fixed multiplicity in Problem 2.",
+        "revision": "7c0b2b46449de7dac2211a225ec116f9bd3f05db",
+        "sha256": "30c941337c11a5c58f6077706f4cf5ffa9ca2820c95d44d23623a111c638caab"
+      },
+      "state": "preparing",
+      "target_digest": "ff2970ad9586c1b4c11d252a9384f8394c5a0a725c67ae991b55abdea9aa3d59"
+    }
+  }
 }
