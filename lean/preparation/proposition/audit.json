@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The smallest allowed pair p=q=1 gives the usual Schreier inequality.",
+      "clause": "positive-parameters",
+      "conclusion": "Both weights remain fixed while the positive row index varies.",
+      "definitions": "The natural type gives exact integer products and the two explicit positivity hypotheses give the source range.",
+      "dependencies": "Journal §1, p. 2, and its earlier arXiv v1 counterpart give the weights and inequality.",
+      "hypotheses": "Both weights are positive, as in the paper’s positive-index natural-number convention.",
+      "nonvacuity": "For any positive pair the single entry n is admissible when qn≥p and the row has one copy of n.",
+      "quantifiers": "The target quantifies independently over each pair of positive integers p and q before choosing the triangular array.",
+      "scope_and_credit": "Chu, Geng, King, Miller, Tresch and Vasseur pose this weighted problem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero entries are allowed, including the diagonal. A diagonal greater than one supplies multiple indistinguishable copies of n.",
+      "clause": "triangular-row",
+      "conclusion": "The ground multiset for each positive n agrees with the source row.",
+      "definitions": "Binding the replicated multisets gives exactly s(n,i) copies of each label i. Any triangular input extends arbitrarily outside the interval.",
+      "dependencies": "The underbraces in journal Problem 1 and arXiv v1 Problem 1.1 specify the multiplicities.",
+      "hypotheses": "No equality, growth or compatibility among entries or rows is assumed.",
+      "nonvacuity": "Each row can be empty, a single copy of n, or any prescribed finite multiset supported on 1 through n.",
+      "quantifiers": "All two-argument natural-valued functions s are allowed. The row reads only the values at 1≤i≤n.",
+      "scope_and_credit": "The free row s(n,i) is the authors’ Problem 1 input. Section 5 Problem 2 fixes s below n and one copy at n.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An absent diagonal gives no eligible submultiset. With multiple copies of the diagonal, distinct possible multiplicities of n give distinct choices when eligible.",
+      "clause": "admissibility-and-count",
+      "conclusion": "Taking the finite-set cardinality gives the term |H| in the source.",
+      "definitions": "The multiset powerset gives submultisets and toFinset removes duplicate enumerations. F.card counts with multiplicity, while the minimum of its support equals min F.",
+      "dependencies": "Journal §1 defines H and its cardinality. Theorem 2 explicitly introduces distinguishable colours for a separate family.",
+      "hypotheses": "Membership n∈F makes the support nonempty. The filter writes the source inequality with its sides reversed.",
+      "nonvacuity": "At p=q=n=1 with one copy of 1 the count is one. With zero copies the count is zero.",
+      "quantifiers": "For each row the finite set runs over all distinct submultisets of the corresponding ground multiset.",
+      "scope_and_credit": "The uncoloured family is the one posed by the six authors in Problem 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order zero has an empty input and requires an eventually constant sequence. At the earliest start order+1 the oldest usable index is one.",
+      "clause": "recurrence-meaning-and-index",
+      "conclusion": "The proposition formalizes the eventual finite-order autonomous reading, which includes the paper’s constant-coefficient recurrences.",
+      "definitions": "Fin order indexes the most recent count through the oldest. The input contains counts alone.",
+      "dependencies": "The journal asks “Find the recurrence (if any)” for the positive-index sequence without specifying a recurrence class. The quoted sentence is the explicit reading in the frozen manuscript.",
+      "hypotheses": "The bound order < start ensures the current index and every index read are positive.",
+      "nonvacuity": "All-zero rows give the constant-zero sequence and a valid order-zero recurrence. Independent diagonal entries also make nonconstant sequences possible.",
+      "quantifiers": "Each positive p,q and complete array can have its own order, starting index and one fixed function. The same function must work at every n from that start.",
+      "scope_and_credit": "The broad question is the authors’ Problem 1. The finite-history interpretation is stated in the registration.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "355ed6b44b39d018b644bbddaa1526f3b9339198d3189ba694aa66e4a60e583f",
+  "repository": "lean4human/L4H-20261208-230614-6C59-ChuSchreierArbitraryMultiplicityRecurrence",
+  "reviewer_operation": "site-review-8tbzvZ9zk06IZt-_VIym_jE-xgm-nZTYD59U3duFgOg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The journal PDF and arXiv v1 agree on all six authors, the nonnegative triangular array, the uncoloured weighted Schreier family and the positive sequence indices. The bilingual frozen registration states the finite-order autonomous interpretation of the request for a recurrence and explicitly places the order, starting index and rule after the array. The official target and publication input agree byte for byte. Finite multiset and positive-index correspondence establishes the mathematical clauses. Journal Theorem 1 and the pinned TrureTuring problem2_positive apply to fixed multiplicity. The five §5 conjectured equations and the nonlinear direction have separate scopes.",
+  "source_digest": "30c941337c11a5c58f6077706f4cf5ffa9ca2820c95d44d23623a111c638caab",
+  "target_id": "proposition"
+}
