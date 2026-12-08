@@ -24,6 +24,30 @@
           "value": "本问考察在每行的允许重数可以独立选取时，已有计数能对下一项施加多少限制。"
         }
       },
+      "review": {
+        "boundary_cases": "The inequality is inclusive. Empty rows and zero diagonal give zero. Multiple copies at the diagonal are admitted. The continuation starts at N≥r+1, with an empty history at order zero.",
+        "correspondence": {
+          "conclusion": "For every admissible weight pair and array, ask for the existence of a finite-order, index-independent rule reproducing every sufficiently late count from the specified list of earlier counts.",
+          "correspondence": "The multiset ground has exactly the stated multiplicities. Its finite set of distinct admissible submultisets represents H, so its cardinality is the same sequence term. Conversely, every triangular array is represented by a Lean function through arbitrary values off the triangle. The indices from Fin order produce exactly the history in the frozen recurrence equation.",
+          "definitions": "For each row, write the allowed copies using the natural-valued triangular multiplicities. The finite set consists of submultisets containing n that pass the weighted minimum/size bound.",
+          "hypotheses": "The weights p and q are positive. The sequence starts at index one. Every multiplicity is nonnegative and rows have independent inputs.",
+          "reviewer": "site-review-8tbzvZ9zk06IZt-_VIym_jE-xgm-nZTYD59U3duFgOg",
+          "scope": "The journal leaves the recurrence class unspecified. The frozen question explicitly takes the finite-history interpretation with a fixed function for each array. Reading the current row or including n as input belongs to other precisely defined questions. Section 5 Problem 2 and its five examples concern fixed multiplicities.",
+          "source_statement": "Integers 26 (2026), #A53, §1, Problem 1, printed and PDF p. 2. The same source formula and question are arXiv:2509.05158v1 §1, Problem 1.1."
+        },
+        "dependencies": "The source definitions are in journal §1 and its fixed v1 preprint counterpart. The specific recurrences in journal Theorem 1 and §5 use constant coefficients. The frozen model uses Mathlib finite intervals, multiset replication and powersets, and finite-set cardinality.",
+        "domains": "Natural row and value indices, positive natural weights, nonnegative natural multiplicities, finite multisets and natural cardinalities.",
+        "evidence": {
+          "audit_sha256": "b48716b500d955284fc781a753746125551aa8113ae4afe524d725c411bce00f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "355ed6b44b39d018b644bbddaa1526f3b9339198d3189ba694aa66e4a60e583f"
+        },
+        "nonvacuity": "A row with only one copy of n contributes one as soon as qn≥p. Making the diagonal independently zero or one makes either count attainable at each sufficiently large n.",
+        "preparer": "site-publication-7c0b2b46449de7dac2211a225ec116f9bd3f05db",
+        "reviewer": "site-review-8tbzvZ9zk06IZt-_VIym_jE-xgm-nZTYD59U3duFgOg",
+        "source_sha256": "30c941337c11a5c58f6077706f4cf5ffa9ca2820c95d44d23623a111c638caab",
+        "target_digest": "ff2970ad9586c1b4c11d252a9384f8394c5a0a725c67ae991b55abdea9aa3d59"
+      },
       "source": {
         "authors": [
           "Hùng Việt Chu",
@@ -39,7 +63,7 @@
         "revision": "7c0b2b46449de7dac2211a225ec116f9bd3f05db",
         "sha256": "30c941337c11a5c58f6077706f4cf5ffa9ca2820c95d44d23623a111c638caab"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ff2970ad9586c1b4c11d252a9384f8394c5a0a725c67ae991b55abdea9aa3d59"
     }
   }
